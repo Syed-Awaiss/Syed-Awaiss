@@ -1,296 +1,271 @@
 
-<!-- PROFILE BANNER -->
+<!-- HEADER -->
+
+<h1 align="center">Syed Awais Bokhari</h1>
+
+<h3 align="center">
+Senior Data Engineer | Cloud Data Architecture
+</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0078D4,100:00D9FF&height=220&section=header&text=Syed%20Awais%20Bokhari&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Senior%20Data%20Engineer%20%7C%20Cloud%20Data%20Architect&descAlignY=58&descSize=18" width="100%"/>
-</p>
-
-<!-- ANIMATED INTRODUCTION -->
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Senior+Data+Engineer;8%2B+Years+of+Engineering+Experience;Databricks+%7C+Snowflake+%7C+Apache+Spark;Azure+%7C+AWS+%7C+GCP;Building+Scalable+Data+Platforms;Real-Time+Streaming+%7C+AI-Ready+Data" alt="Typing SVG"/>
-</p>
-
-<p align="center">
-  <a href="mailto:sydbokhari01@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Syed-Awais-Bokhari">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <img src="https://img.shields.io/badge/Location-Atlanta%2C%20Georgia-0078D4?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Syed-Awais-Bokhari&label=Profile%20Views&color=0078D4&style=flat-square"/>
-  <img src="https://img.shields.io/github/followers/Syed-Awais-Bokhari?label=Followers&style=flat-square&color=0078D4"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=800&lines=Senior+Data+Engineer;8%2B+Years+of+Professional+Experience;Databricks+%7C+Snowflake+%7C+Apache+Spark;Cloud+Data+Platforms+%26+Real-Time+Streaming;Building+Reliable+and+Scalable+Data+Systems" alt="Professional Introduction"/>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I am a Senior Data Engineer with 8+ years of experience designing,
-building, and modernizing enterprise-grade data platforms across
-Healthcare, FinTech, Retail, and E-commerce.
+Senior Data Engineer with 8+ years of experience designing,
+building, and modernizing enterprise data platforms across
+healthcare, financial services, retail, and e-commerce.
 
-My expertise spans cloud-native data architecture, distributed data
-processing, real-time streaming, enterprise data warehousing,
-data governance, and AI-ready data infrastructure.
+Specialized in cloud-native data architecture, distributed
+data processing, real-time streaming, data warehousing,
+and AI-ready data infrastructure.
 
-I enjoy solving complex engineering challenges and transforming
-raw data into reliable, scalable, and actionable data products.
+My focus is on building reliable, scalable, secure,
+and maintainable data platforms that deliver measurable
+business value.
 
-- 🏗️ Enterprise Data Architecture and Lakehouse Platforms
-- ⚡ Real-Time Streaming and Distributed Data Processing
-- ☁️ Multi-Cloud Engineering across Azure, AWS, and GCP
-- 📊 Enterprise Data Warehousing and Dimensional Modeling
-- 🤖 AI/ML Data Infrastructure and Feature Engineering
-- 🔐 Data Governance, Security, and Compliance
-- 🚀 Cloud Migration and Platform Modernization
-- 👥 Technical Leadership and Engineering Mentorship
-- 📍 Based in Atlanta, Georgia, United States
-- 📧 Contact: sydbokhari01@gmail.com
+- Enterprise Data Architecture and Engineering
+- Cloud Data Platform Modernization
+- Distributed Computing and Real-Time Streaming
+- Data Warehousing and Dimensional Modeling
+- AI/ML Data Infrastructure
+- Data Governance and Observability
+- Technical Leadership and Mentorship
 
 ---
 
-## 🏆 Career Highlights
+## Career Highlights
 
-| Achievement | Impact |
+| Area | Professional Achievement |
 |:---|:---|
-| Professional Experience | 8+ Years |
-| Enterprise Source Integration | 15+ Source Systems |
-| Production Pipeline Reliability | 99.9% |
+| Industry Experience | 8+ Years |
+| Data Integration | 15+ Enterprise Source Systems |
+| Pipeline Reliability | 99.9% |
 | Infrastructure Cost Reduction | Approximately 35% |
-| Analytics Performance Improvement | More than 50% |
+| Analytics Performance Improvement | 50%+ |
 | Regulatory Reporting Improvement | Approximately 40% |
-| Report Generation Optimization | More than 30% |
-| Daily Data Processing | Tens of Millions of Records |
+| Report Generation Optimization | 30%+ |
+| Data Processing | Tens of Millions of Records Daily |
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Stack
 
-### 💻 Programming Languages
+### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1F2937?style=for-the-badge&logo=python&logoColor=58A6FF)
+![SQL](https://img.shields.io/badge/SQL-1F2937?style=for-the-badge&logo=postgresql&logoColor=58A6FF)
+![Scala](https://img.shields.io/badge/Scala-1F2937?style=for-the-badge&logo=scala&logoColor=58A6FF)
+![Bash](https://img.shields.io/badge/Bash-1F2937?style=for-the-badge&logo=gnubash&logoColor=58A6FF)
+![PySpark](https://img.shields.io/badge/PySpark-1F2937?style=for-the-badge&logo=apachespark&logoColor=58A6FF)
 
-### ☁️ Cloud Platforms
+### Cloud Platforms
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge)
-![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-1F2937?style=for-the-badge)
+![AWS](https://img.shields.io/badge/Amazon_Web_Services-1F2937?style=for-the-badge)
+![GCP](https://img.shields.io/badge/Google_Cloud-1F2937?style=for-the-badge&logo=googlecloud&logoColor=58A6FF)
 
-### 🏢 Data Platforms & Warehousing
+### Data Platforms & Warehousing
 
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD8?style=for-the-badge)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Redshift](https://img.shields.io/badge/Amazon_Redshift-8C4FFF?style=for-the-badge)
-![Azure Synapse](https://img.shields.io/badge/Azure_Synapse-0078D4?style=for-the-badge)
-![Teradata](https://img.shields.io/badge/Teradata-F37440?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/Databricks-1F2937?style=for-the-badge&logo=databricks&logoColor=58A6FF)
+![Snowflake](https://img.shields.io/badge/Snowflake-1F2937?style=for-the-badge&logo=snowflake&logoColor=58A6FF)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-1F2937?style=for-the-badge)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-1F2937?style=for-the-badge)
+![BigQuery](https://img.shields.io/badge/BigQuery-1F2937?style=for-the-badge&logo=googlebigquery&logoColor=58A6FF)
+![Redshift](https://img.shields.io/badge/Amazon_Redshift-1F2937?style=for-the-badge)
+![Synapse](https://img.shields.io/badge/Azure_Synapse-1F2937?style=for-the-badge)
+![Teradata](https://img.shields.io/badge/Teradata-1F2937?style=for-the-badge)
 
-### ⚡ Big Data & Real-Time Streaming
+### Big Data & Streaming
 
-![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![Hive](https://img.shields.io/badge/Apache_Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black)
-![Flink](https://img.shields.io/badge/Apache_Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white)
-![Kinesis](https://img.shields.io/badge/Amazon_Kinesis-FF9900?style=for-the-badge)
-![Event Hubs](https://img.shields.io/badge/Azure_Event_Hubs-0078D4?style=for-the-badge)
-![CDC](https://img.shields.io/badge/Change_Data_Capture-009688?style=for-the-badge)
+![Spark](https://img.shields.io/badge/Apache_Spark-1F2937?style=for-the-badge&logo=apachespark&logoColor=58A6FF)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-1F2937?style=for-the-badge&logo=apachekafka&logoColor=58A6FF)
+![Hadoop](https://img.shields.io/badge/Hadoop-1F2937?style=for-the-badge&logo=apachehadoop&logoColor=58A6FF)
+![Hive](https://img.shields.io/badge/Apache_Hive-1F2937?style=for-the-badge&logo=apachehive&logoColor=58A6FF)
+![Flink](https://img.shields.io/badge/Apache_Flink-1F2937?style=for-the-badge&logo=apacheflink&logoColor=58A6FF)
+![Kinesis](https://img.shields.io/badge/Amazon_Kinesis-1F2937?style=for-the-badge)
+![Event Hubs](https://img.shields.io/badge/Azure_Event_Hubs-1F2937?style=for-the-badge)
+![CDC](https://img.shields.io/badge/Change_Data_Capture-1F2937?style=for-the-badge)
 
-### 🔄 ETL, ELT & Orchestration
+### ETL, ELT & Orchestration
 
-![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![ADF](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge)
-![Fivetran](https://img.shields.io/badge/Fivetran-0073FF?style=for-the-badge)
-![Informatica](https://img.shields.io/badge/Informatica-FF4D00?style=for-the-badge)
-![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=for-the-badge)
-![AWS Glue](https://img.shields.io/badge/AWS_Glue-FF9900?style=for-the-badge)
-![Dataflow](https://img.shields.io/badge/Google_Dataflow-4285F4?style=for-the-badge)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-1F2937?style=for-the-badge&logo=apacheairflow&logoColor=58A6FF)
+![dbt](https://img.shields.io/badge/dbt-1F2937?style=for-the-badge&logo=dbt&logoColor=58A6FF)
+![ADF](https://img.shields.io/badge/Azure_Data_Factory-1F2937?style=for-the-badge)
+![Fivetran](https://img.shields.io/badge/Fivetran-1F2937?style=for-the-badge)
+![Informatica](https://img.shields.io/badge/Informatica-1F2937?style=for-the-badge)
+![SSIS](https://img.shields.io/badge/SSIS-1F2937?style=for-the-badge)
+![AWS Glue](https://img.shields.io/badge/AWS_Glue-1F2937?style=for-the-badge)
+![Dataflow](https://img.shields.io/badge/Google_Dataflow-1F2937?style=for-the-badge)
 
-### 🗄️ Databases
+### Databases
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=for-the-badge&logo=postgresql&logoColor=58A6FF)
+![MySQL](https://img.shields.io/badge/MySQL-1F2937?style=for-the-badge&logo=mysql&logoColor=58A6FF)
+![SQL Server](https://img.shields.io/badge/SQL_Server-1F2937?style=for-the-badge)
+![Oracle](https://img.shields.io/badge/Oracle-1F2937?style=for-the-badge)
+![MongoDB](https://img.shields.io/badge/MongoDB-1F2937?style=for-the-badge&logo=mongodb&logoColor=58A6FF)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-1F2937?style=for-the-badge&logo=clickhouse&logoColor=58A6FF)
 
-### 🚀 DevOps & Infrastructure
+### DevOps & Infrastructure
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![CICD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-1F2937?style=for-the-badge&logo=docker&logoColor=58A6FF)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1F2937?style=for-the-badge&logo=kubernetes&logoColor=58A6FF)
+![Terraform](https://img.shields.io/badge/Terraform-1F2937?style=for-the-badge&logo=terraform&logoColor=58A6FF)
+![Git](https://img.shields.io/badge/Git-1F2937?style=for-the-badge&logo=git&logoColor=58A6FF)
+![GitHub](https://img.shields.io/badge/GitHub-1F2937?style=for-the-badge&logo=github&logoColor=58A6FF)
+![Jenkins](https://img.shields.io/badge/Jenkins-1F2937?style=for-the-badge&logo=jenkins&logoColor=58A6FF)
+![GitLab](https://img.shields.io/badge/GitLab-1F2937?style=for-the-badge&logo=gitlab&logoColor=58A6FF)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-1F2937?style=for-the-badge)
 
-### 📊 Business Intelligence & Analytics
+### Business Intelligence
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
-![Looker](https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white)
-![SSAS](https://img.shields.io/badge/SSAS-CC2927?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-1F2937?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-1F2937?style=for-the-badge)
+![Looker](https://img.shields.io/badge/Looker-1F2937?style=for-the-badge&logo=looker&logoColor=58A6FF)
+![SSAS](https://img.shields.io/badge/SSAS-1F2937?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-1F2937?style=for-the-badge)
 
-### 🤖 AI/ML Data Infrastructure
+### AI/ML Data Infrastructure
 
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![MLOps](https://img.shields.io/badge/MLOps-412991?style=for-the-badge)
-![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-009688?style=for-the-badge)
-![Vector Databases](https://img.shields.io/badge/Vector_Databases-FF6F00?style=for-the-badge)
-![Embeddings](https://img.shields.io/badge/Embeddings-6C63FF?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG_Data_Pipelines-8A2BE2?style=for-the-badge)
+![MLflow](https://img.shields.io/badge/MLflow-1F2937?style=for-the-badge&logo=mlflow&logoColor=58A6FF)
+![MLOps](https://img.shields.io/badge/MLOps-1F2937?style=for-the-badge)
+![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-1F2937?style=for-the-badge)
+![Feature Stores](https://img.shields.io/badge/Feature_Stores-1F2937?style=for-the-badge)
+![Vector Databases](https://img.shields.io/badge/Vector_Databases-1F2937?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Embeddings-1F2937?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG_Data_Pipelines-1F2937?style=for-the-badge)
 
 ---
 
-## 🏗️ Core Engineering Expertise
+## Core Engineering Expertise
 
-| Domain | Technical Expertise |
+| Domain | Expertise |
 |:---|:---|
-| Data Engineering | ETL, ELT, CDC, Batch and Streaming |
+| Data Engineering | ETL, ELT, CDC, Batch & Streaming |
 | Data Architecture | Lakehouse, Medallion Architecture, Data Mesh |
-| Data Modeling | Star Schema, Snowflake Schema, SCD Type 1 and 2 |
-| Cloud Engineering | Azure, AWS, GCP, Cloud Modernization |
-| Data Reliability | Testing, Monitoring, Observability, Reconciliation |
-| Data Governance | Metadata, Lineage, Data Contracts, Data Quality |
-| Data Security | Encryption, Access Controls, PHI, PII |
+| Data Modeling | Dimensional Modeling, Star Schema, SCD Type 1 & 2 |
+| Cloud Engineering | Azure, AWS, GCP, Cloud Migration |
+| Data Reliability | Testing, Monitoring, Observability |
+| Data Governance | Lineage, Metadata, Data Contracts |
+| Security | Encryption, Access Controls, PHI, PII |
 | Healthcare | HL7, FHIR, Epic EHR, Claims, HIPAA |
 | Financial Services | Fraud Detection, Risk Analytics, PCI DSS, SOX |
-| AI Infrastructure | Feature Stores, Embeddings, RAG Data Preparation |
-| Business Intelligence | Power BI, Tableau, Looker, Semantic Models |
-| DevOps | Git, Jenkins, Terraform, Docker, Kubernetes |
+| AI/ML Infrastructure | Feature Pipelines, Embeddings, RAG |
+| Infrastructure | Terraform, Docker, Kubernetes, CI/CD |
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
-### 🏥 Mayo Clinic
+### Mayo Clinic
 
 **Senior Data Engineer**  
-January 2022 - Present
+January 2022 — Present
 
-- Lead enterprise data engineering initiatives supporting clinical
-  analytics, healthcare research, and machine learning.
-- Architected governed Databricks and Delta Lake lakehouse platforms
+- Lead enterprise data engineering initiatives supporting
+  clinical analytics, research, and machine learning.
+- Architected governed Databricks and Delta Lake platforms
   using Medallion Architecture.
-- Integrated clinical, billing, and operational data from more
-  than 15 enterprise source systems.
+- Integrated clinical and operational data from 15+ source systems.
 - Modernized legacy Teradata and SQL Server workloads.
 - Reduced infrastructure and licensing costs by approximately 35%.
-- Improved analytics performance by more than 50%.
-- Built HL7 and FHIR pipelines integrating Epic EHR and claims data.
-- Developed PySpark, Kafka, and Airflow workflows achieving
-  99.9% production pipeline reliability.
-- Developed ML-ready datasets and feature engineering pipelines.
-- Established data governance, quality, lineage, and validation.
-- Mentored engineers and led architecture decisions.
-
-**Tech Stack:** Azure, Databricks, Delta Lake, PySpark, Snowflake,
-Kafka, Airflow, Azure Synapse, HL7, FHIR.
-
----
-
-### 💳 BlueOrange
-
-**Data Engineer**  
-September 2019 - December 2021
-
-- Built enterprise data engineering solutions for financial
-  services, fraud detection, and regulatory reporting.
-- Developed real-time transaction processing using Spark and Kafka.
-- Reduced fraud alert latency from hours to minutes.
-- Migrated legacy ETL workloads to modern cloud data platforms.
-- Reduced regulatory reporting turnaround time by approximately 40%.
-- Designed reusable Snowflake and dbt ELT frameworks.
-- Implemented PCI DSS-aligned data protection.
-- Developed enterprise dimensional data models.
-- Built reusable source ingestion frameworks.
-- Automated deployments using Git and Jenkins CI/CD.
-
-**Tech Stack:** AWS, Azure, Snowflake, Databricks, Kafka,
-Spark, Python, SQL, dbt, BigQuery, Jenkins.
-
----
-
-### 🛒 Weston Chase
-
-**ETL & Data Warehouse Engineer**  
-June 2017 - August 2019
-
-- Built enterprise ETL and data warehouse solutions
-  for retail and e-commerce analytics.
-- Integrated sales, inventory, merchandising, and finance data.
-- Developed complex SQL queries and stored procedures.
-- Implemented data validation and reconciliation frameworks.
-- Optimized SQL workloads using indexing and execution plans.
-- Reduced critical report generation time by more than 30%.
-- Supported Power BI, SSAS, OLAP cubes, and semantic models.
-- Managed production support and release processes.
-- Developed technical documentation and data mappings.
-
-**Tech Stack:** Informatica PowerCenter, SSIS, SQL Server,
-Python, Power BI, SSAS.
-
----
-
-## 📂 Selected Professional Projects
-
-> The following are summaries of professional project experience.
-> Employer-owned source code and confidential datasets are not published.
-
-### 🏥 01. Enterprise Healthcare Lakehouse
-
-Designed a governed cloud lakehouse to consolidate clinical,
-operational, billing, and claims data into a unified analytical
-platform supporting healthcare research and reporting.
-
-**Architecture:**
-
-```text
-Epic EHR | Claims | Clinical Systems | Operational Data
-                        |
-               Data Ingestion Layer
-                        |
-               Bronze - Raw Data
-                        |
-           Silver - Validated Data
-                        |
-            Gold - Analytical Data
-                        |
-          BI Analytics | ML | Reporting
-```
+- Improved analytical performance by more than 50%.
+- Built HL7 and FHIR healthcare integration pipelines.
+- Developed distributed data workflows achieving 99.9% reliability.
+- Built reusable feature engineering and ML-ready datasets.
+- Established data governance, quality, and lineage standards.
+- Mentored engineers and guided architecture decisions.
 
 **Technologies:** Azure, Databricks, Delta Lake, PySpark,
-Airflow, HL7, FHIR.
+Snowflake, Kafka, Airflow, Synapse, HL7, FHIR.
 
-**Business Impact:**
+---
+
+### BlueOrange
+
+**Data Engineer**  
+September 2019 — December 2021
+
+- Built financial data platforms supporting fraud detection,
+  transaction monitoring, and regulatory reporting.
+- Developed real-time transaction pipelines using Spark and Kafka.
+- Reduced fraud alert latency from hours to minutes.
+- Modernized legacy ETL workloads into cloud-native platforms.
+- Reduced regulatory reporting turnaround time by approximately 40%.
+- Designed reusable Snowflake and dbt ELT frameworks.
+- Implemented secure financial data processing.
+- Developed enterprise dimensional data models.
+- Built reusable source ingestion frameworks.
+- Automated deployments using Git and Jenkins.
+
+**Technologies:** AWS, Azure, Snowflake, Databricks,
+Kafka, Spark, Python, SQL, dbt, BigQuery, Jenkins.
+
+---
+
+### Weston Chase
+
+**ETL & Data Warehouse Engineer**  
+June 2017 — August 2019
+
+- Developed enterprise retail and e-commerce data warehouses.
+- Integrated sales, inventory, merchandising, and financial data.
+- Built ETL pipelines using Informatica, SSIS, SQL, and Python.
+- Developed complex SQL transformations and stored procedures.
+- Implemented data validation and reconciliation frameworks.
+- Optimized queries, indexes, and database execution plans.
+- Reduced critical report generation time by more than 30%.
+- Supported Power BI, SSAS, and enterprise reporting.
+- Managed production support and release processes.
+
+**Technologies:** Informatica PowerCenter, SSIS,
+SQL Server, Python, Power BI, SSAS.
+
+---
+
+## Selected Projects
+
+> Professional project case studies based on enterprise experience.
+> Confidential datasets and employer-owned source code are not published.
+
+### 01 — Enterprise Healthcare Lakehouse
+
+Designed a scalable cloud lakehouse integrating clinical,
+billing, claims, and operational datasets into a governed
+analytical platform.
+
+```text
+Source Systems
+      |
+Data Ingestion
+      |
+Bronze Layer
+      |
+Silver Layer
+      |
+Gold Layer
+      |
+Analytics | Reporting | Machine Learning
+```
+
+**Stack:** Azure, Databricks, PySpark, Delta Lake, Airflow.
+
+**Impact:**
 
 - Integrated 15+ enterprise data sources.
 - Achieved 99.9% pipeline reliability.
-- Improved analytics performance by more than 50%.
+- Improved analytical performance by more than 50%.
 
 ---
 
-### 💳 02. Real-Time Fraud Detection Platform
+### 02 — Real-Time Fraud Detection Platform
 
-Built real-time financial data pipelines supporting
-fraud detection, transaction monitoring, and risk analytics.
-
-**Architecture:**
+Developed distributed streaming pipelines for financial
+transaction processing, fraud analytics, and risk monitoring.
 
 ```text
 Financial Transactions
@@ -299,246 +274,220 @@ Financial Transactions
           |
  Spark Structured Streaming
           |
-  Validation & Transformation
+   Data Transformation
           |
-    Curated Risk Datasets
+    Curated Risk Data
           |
-   Fraud Models & Analytics
+    Fraud & Risk Models
 ```
 
-**Technologies:** Apache Kafka, PySpark, Spark Structured Streaming,
-Python, Airflow.
+**Stack:** Kafka, Spark Structured Streaming,
+PySpark, Python, Airflow.
 
-**Business Impact:**
+**Impact:**
 
 - Processed millions of daily financial transactions.
 - Reduced fraud alert latency from hours to minutes.
-- Implemented secure processing of financial information.
+- Established secure financial data processing.
 
 ---
 
-### ❄️ 03. Snowflake Enterprise Data Warehouse
+### 03 — Snowflake Enterprise Data Warehouse
 
-Designed reusable Snowflake and dbt transformation frameworks
-for financial reporting, risk analytics, and regulatory compliance.
-
-**Architecture:**
+Designed reusable ELT frameworks for financial reporting,
+regulatory compliance, and enterprise analytics.
 
 ```text
-REST APIs | Databases | Flat Files
-                 |
-           Raw Data Layer
-                 |
-       dbt Transformation
-                 |
-      Fact & Dimension Models
-                 |
-        Analytical Data Marts
-                 |
-       Business Intelligence
+APIs | Databases | Flat Files
+             |
+       Raw Data Layer
+             |
+      dbt Transformation
+             |
+      Dimensional Models
+             |
+        Data Marts
+             |
+     Business Intelligence
 ```
 
-**Technologies:** Snowflake, dbt, SQL, Python.
+**Stack:** Snowflake, dbt, SQL, Python.
 
-**Key Features:**
+**Capabilities:**
 
-- Incremental ELT processing.
-- Star and Snowflake schema design.
+- Incremental processing.
+- Star and Snowflake schemas.
 - Automated data validation.
 - Reusable analytical datasets.
-- Standardized financial reporting.
+- Performance optimization.
 
 ---
 
-### 🤖 04. AI-Ready Healthcare Data Platform
+### 04 — AI-Ready Data Infrastructure
 
-Developed scalable data infrastructure supporting
-predictive analytics, machine learning, and RAG use cases.
-
-**Architecture:**
+Developed data infrastructure supporting predictive
+analytics, feature engineering, semantic search,
+and retrieval-augmented generation.
 
 ```text
-Clinical & Operational Data
-            |
-    Data Transformation
-            |
-     Feature Engineering
-            |
-     ML-Ready Datasets
-            |
- Embedding & Vector Pipelines
-            |
-    ML Models | RAG Applications
+Enterprise Data Sources
+           |
+   Data Transformation
+           |
+   Governed Data Layer
+        /      \
+       /        \
+Feature Data    Embeddings
+      |             |
+  ML Models     Vector Search
+                    |
+              RAG Applications
 ```
 
-**Technologies:** Databricks, Python, Spark, Embeddings,
-Vector Databases, Feature Engineering.
+**Stack:** Python, Databricks, Spark,
+Feature Engineering, Vector Databases.
 
-**Key Features:**
+**Capabilities:**
 
-- Reusable feature engineering pipelines.
-- Governed machine learning datasets.
-- Semantic search infrastructure.
-- Clinical data preparation for AI workloads.
+- Reusable machine-learning datasets.
+- Feature engineering pipelines.
+- Embedding pipelines.
+- Governed data preparation for AI applications.
 
 ---
 
-### ☁️ 05. Cloud Data Platform Modernization
+### 05 — Cloud Data Platform Modernization
 
-Modernized legacy data platforms into scalable
-cloud-native architectures.
+Modernized legacy enterprise data platforms into
+scalable cloud-native architectures.
 
-**Technologies:** Azure, AWS, Databricks, Snowflake,
-SQL Server, Teradata, Informatica.
+**Stack:** Azure, AWS, Databricks, Snowflake,
+Teradata, SQL Server, Informatica.
 
-**Business Impact:**
+**Impact:**
 
 - Reduced infrastructure and licensing costs.
-- Improved scalability and performance.
+- Improved analytical performance.
 - Modernized legacy ETL workflows.
-- Reduced manual maintenance requirements.
+- Improved platform scalability and maintainability.
 
 ---
 
-### 🛒 06. Retail Analytics Data Warehouse
+### 06 — Retail Analytics Data Warehouse
 
-Developed an enterprise warehouse supporting sales,
-inventory, merchandising, and financial analytics.
+Built a centralized enterprise warehouse supporting
+sales, inventory, merchandising, and financial reporting.
 
-**Technologies:** SQL Server, Python, SSIS,
+**Stack:** SQL Server, Python, SSIS,
 Informatica, Power BI, SSAS.
 
-**Business Impact:**
+**Impact:**
 
-- Centralized retail data for enterprise reporting.
+- Centralized enterprise retail data.
 - Improved reporting accuracy and consistency.
 - Reduced report generation time by more than 30%.
 
 ---
 
-## 📐 Data Architecture Expertise
+## Data Architecture
 
 ### Medallion Architecture
 
 ```text
-+--------------------------------------+
-|          SOURCE SYSTEMS              |
-| APIs | Databases | Files | Streaming |
-+------------------+-------------------+
-                   |
-                   v
-+--------------------------------------+
-|             BRONZE LAYER             |
-|     Raw Data | Historical Storage    |
-+------------------+-------------------+
-                   |
-                   v
-+--------------------------------------+
-|             SILVER LAYER             |
-|   Cleansing | Validation | Quality   |
-+------------------+-------------------+
-                   |
-                   v
-+--------------------------------------+
-|              GOLD LAYER              |
-|  Data Marts | Facts | Dimensions     |
-+------------------+-------------------+
-                   |
-                   v
-+--------------------------------------+
-|       ANALYTICS & CONSUMPTION        |
-|    Power BI | Reporting | AI/ML      |
-+--------------------------------------+
++-------------------------------------------+
+|              SOURCE SYSTEMS               |
+|      APIs | Databases | Files | Events    |
++---------------------+---------------------+
+                      |
+                      v
++-------------------------------------------+
+|               BRONZE LAYER                |
+|       Raw Data | Historical Storage       |
++---------------------+---------------------+
+                      |
+                      v
++-------------------------------------------+
+|               SILVER LAYER                |
+|    Cleansing | Validation | Data Quality  |
++---------------------+---------------------+
+                      |
+                      v
++-------------------------------------------+
+|                GOLD LAYER                 |
+|    Data Marts | Facts | Dimensions        |
++---------------------+---------------------+
+                      |
+                      v
++-------------------------------------------+
+|          ANALYTICS & CONSUMPTION          |
+|       Reporting | Power BI | AI/ML        |
++-------------------------------------------+
 ```
 
 ---
 
-## 🔐 Data Governance & Security
+## Data Governance & Reliability
 
-- Data Quality and Automated Validation
+- Automated Data Quality and Validation
 - Data Lineage and Metadata Management
 - Data Contracts and Schema Validation
 - Role-Based Access Controls
-- Data Encryption and Tokenization
-- HIPAA and Healthcare Data Protection
-- PHI and PII Protection
-- PCI DSS and Financial Data Security
-- SOX and Regulatory Reporting
-- Production Monitoring and Incident Resolution
+- Encryption and Sensitive Data Protection
+- HIPAA and Healthcare Data Security
+- PCI DSS and Financial Compliance
+- Pipeline Monitoring and Observability
+- Production Support and Incident Resolution
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Syed-Awais-Bokhari&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub Statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Awais-Bokhari&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Syed-Awais-Bokhari&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=58A6FF&icon_color=58A6FF" alt="GitHub Statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Awais-Bokhari&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=58A6FF" alt="Top Languages"/>
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+## Contribution Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Syed-Awais-Bokhari&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Syed-Awais-Bokhari&bg_color=0D1117&color=58A6FF&line=58A6FF&point=58A6FF&area=true&hide_border=true" alt="Contribution Activity"/>
 </p>
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Syed-Awais-Bokhari&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
-</p>
-
----
-
-## 🎓 Education
+## Education
 
 **Bachelor of Science in Computer Science**
 
 ---
 
-## 🎯 Professional Interests
+## Professional Interests
 
-- Enterprise Data Platform Architecture
-- Modern Cloud Data Engineering
-- Real-Time Streaming Analytics
-- Data Lakehouse Architecture
-- AI-Ready Data Infrastructure
-- Data Governance and Observability
-- Distributed Computing
-- Cloud Infrastructure Automation
-- Scalable Data Products
+- Enterprise Data Engineering
+- Cloud Data Architecture
+- Distributed Systems
+- Real-Time Analytics
 - Open Source Data Engineering
+- AI-Ready Data Platforms
+- Infrastructure Automation
+- Data Governance and Reliability
 
 ---
 
-## 🤝 Connect With Me
+## Contact
 
-<p align="center">
-  <a href="mailto:sydbokhari01@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Syed-Awais-Bokhari">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+**Email:** [sydbokhari01@gmail.com](mailto:sydbokhari01@gmail.com)
+
+**Location:** Atlanta, Georgia, United States
 
 ---
 
-<h3 align="center">
-
-Building Reliable Data Platforms.
-Engineering Scalable Solutions.
-Delivering Meaningful Business Impact.
-
-</h3>
-
 <p align="center">
-  ⭐ Thank you for visiting my GitHub profile!
+  <b>Building Reliable Data Platforms and Scalable Engineering Solutions.</b>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0078D4,100:00D9FF&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=58A6FF&height=100&section=footer" width="100%"/>
 </p>
