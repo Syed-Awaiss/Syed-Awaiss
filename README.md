@@ -1,14 +1,14 @@
 
-<!-- HEADER -->
-
-<h1 align="center">Syed Awais Bokhari</h1>
-
-<h3 align="center">
-Senior Data Engineer | Cloud Data Architecture
-</h3>
+<!-- PROFESSIONAL HEADER BANNER -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=800&lines=Senior+Data+Engineer;8%2B+Years+of+Professional+Experience;Databricks+%7C+Snowflake+%7C+Apache+Spark;Cloud+Data+Platforms+%26+Real-Time+Streaming;Building+Reliable+and+Scalable+Data+Systems" alt="Professional Introduction"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142C4B,100:245A91&height=250&section=header&text=Syed%20Awais%20Bokhari&fontSize=38&fontColor=58A6FF&fontAlignY=35&desc=Senior%20Data%20Engineer%20%7C%20Cloud%20Data%20Architecture&descSize=18&descAlignY=55&animation=fadeIn" width="100%" alt="Profile Banner"/>
+</p>
+
+<!-- ANIMATED INTRODUCTION -->
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=800&lines=Senior+Data+Engineer;8%2B+Years+of+Professional+Experience;Databricks+%7C+Snowflake+%7C+Apache+Spark;Azure+%7C+AWS+%7C+GCP;Real-Time+Data+Streaming;Building+Reliable+and+Scalable+Data+Systems" alt="Typing Introduction"/>
 </p>
 
 ---
@@ -17,11 +17,11 @@ Senior Data Engineer | Cloud Data Architecture
 
 Senior Data Engineer with 8+ years of experience designing,
 building, and modernizing enterprise data platforms across
-healthcare, financial services, retail, and e-commerce.
+Healthcare, Financial Services, Retail, and E-commerce.
 
 Specialized in cloud-native data architecture, distributed
-data processing, real-time streaming, data warehousing,
-and AI-ready data infrastructure.
+data processing, real-time streaming, enterprise data
+warehousing, and AI-ready data infrastructure.
 
 My focus is on building reliable, scalable, secure,
 and maintainable data platforms that deliver measurable
@@ -79,7 +79,7 @@ business value.
 ![Synapse](https://img.shields.io/badge/Azure_Synapse-1F2937?style=for-the-badge)
 ![Teradata](https://img.shields.io/badge/Teradata-1F2937?style=for-the-badge)
 
-### Big Data & Streaming
+### Big Data & Real-Time Streaming
 
 ![Spark](https://img.shields.io/badge/Apache_Spark-1F2937?style=for-the-badge&logo=apachespark&logoColor=58A6FF)
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-1F2937?style=for-the-badge&logo=apachekafka&logoColor=58A6FF)
@@ -121,7 +121,7 @@ business value.
 ![GitLab](https://img.shields.io/badge/GitLab-1F2937?style=for-the-badge&logo=gitlab&logoColor=58A6FF)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-1F2937?style=for-the-badge)
 
-### Business Intelligence
+### Business Intelligence & Analytics
 
 ![Power BI](https://img.shields.io/badge/Power_BI-1F2937?style=for-the-badge)
 ![Tableau](https://img.shields.io/badge/Tableau-1F2937?style=for-the-badge)
@@ -143,7 +143,7 @@ business value.
 
 ## Core Engineering Expertise
 
-| Domain | Expertise |
+| Domain | Technical Expertise |
 |:---|:---|
 | Data Engineering | ETL, ELT, CDC, Batch & Streaming |
 | Data Architecture | Lakehouse, Medallion Architecture, Data Mesh |
@@ -166,8 +166,8 @@ business value.
 **Senior Data Engineer**  
 January 2022 — Present
 
-- Lead enterprise data engineering initiatives supporting
-  clinical analytics, research, and machine learning.
+- Lead enterprise data engineering initiatives supporting clinical
+  analytics, research, and machine learning.
 - Architected governed Databricks and Delta Lake platforms
   using Medallion Architecture.
 - Integrated clinical and operational data from 15+ source systems.
@@ -238,18 +238,18 @@ Designed a scalable cloud lakehouse integrating clinical,
 billing, claims, and operational datasets into a governed
 analytical platform.
 
-```text
-Source Systems
-      |
-Data Ingestion
-      |
-Bronze Layer
-      |
-Silver Layer
-      |
-Gold Layer
-      |
-Analytics | Reporting | Machine Learning
+```mermaid
+flowchart TD
+    A[Enterprise Source Systems] --> B[Data Ingestion]
+    B --> C[Bronze Layer]
+    C --> D[Silver Layer]
+    D --> E[Gold Layer]
+    E --> F[Business Intelligence]
+    E --> G[Machine Learning]
+    E --> H[Clinical Analytics]
+
+    classDef blue fill:#1F2937,stroke:#58A6FF,color:#58A6FF;
+    class A,B,C,D,E,F,G,H blue;
 ```
 
 **Stack:** Azure, Databricks, PySpark, Delta Lake, Airflow.
@@ -267,18 +267,17 @@ Analytics | Reporting | Machine Learning
 Developed distributed streaming pipelines for financial
 transaction processing, fraud analytics, and risk monitoring.
 
-```text
-Financial Transactions
-          |
-      Apache Kafka
-          |
- Spark Structured Streaming
-          |
-   Data Transformation
-          |
-    Curated Risk Data
-          |
-    Fraud & Risk Models
+```mermaid
+flowchart TD
+    A[Financial Transactions] --> B[Apache Kafka]
+    B --> C[Spark Structured Streaming]
+    C --> D[Validation and Transformation]
+    D --> E[Curated Risk Datasets]
+    E --> F[Fraud Detection Models]
+    E --> G[Risk Analytics]
+
+    classDef blue fill:#1F2937,stroke:#58A6FF,color:#58A6FF;
+    class A,B,C,D,E,F,G blue;
 ```
 
 **Stack:** Kafka, Spark Structured Streaming,
@@ -297,18 +296,18 @@ PySpark, Python, Airflow.
 Designed reusable ELT frameworks for financial reporting,
 regulatory compliance, and enterprise analytics.
 
-```text
-APIs | Databases | Flat Files
-             |
-       Raw Data Layer
-             |
-      dbt Transformation
-             |
-      Dimensional Models
-             |
-        Data Marts
-             |
-     Business Intelligence
+```mermaid
+flowchart TD
+    A[REST APIs] --> D[Raw Data Layer]
+    B[Databases] --> D
+    C[Flat Files] --> D
+    D --> E[dbt Transformation]
+    E --> F[Fact and Dimension Models]
+    F --> G[Analytical Data Marts]
+    G --> H[Business Intelligence]
+
+    classDef blue fill:#1F2937,stroke:#58A6FF,color:#58A6FF;
+    class A,B,C,D,E,F,G,H blue;
 ```
 
 **Stack:** Snowflake, dbt, SQL, Python.
@@ -329,19 +328,19 @@ Developed data infrastructure supporting predictive
 analytics, feature engineering, semantic search,
 and retrieval-augmented generation.
 
-```text
-Enterprise Data Sources
-           |
-   Data Transformation
-           |
-   Governed Data Layer
-        /      \
-       /        \
-Feature Data    Embeddings
-      |             |
-  ML Models     Vector Search
-                    |
-              RAG Applications
+```mermaid
+flowchart TD
+    A[Enterprise Data Sources] --> B[Data Transformation]
+    B --> C[Governed Data Layer]
+    C --> D[Feature Engineering]
+    C --> E[Embedding Pipelines]
+    D --> F[ML Ready Datasets]
+    E --> G[Vector Search]
+    F --> H[Machine Learning Models]
+    G --> I[RAG Applications]
+
+    classDef blue fill:#1F2937,stroke:#58A6FF,color:#58A6FF;
+    class A,B,C,D,E,F,G,H,I blue;
 ```
 
 **Stack:** Python, Databricks, Spark,
@@ -361,6 +360,18 @@ Feature Engineering, Vector Databases.
 Modernized legacy enterprise data platforms into
 scalable cloud-native architectures.
 
+```mermaid
+flowchart LR
+    A[Legacy Data Systems] --> B[Migration and Integration]
+    B --> C[Cloud Storage]
+    C --> D[Distributed Processing]
+    D --> E[Modern Data Warehouse]
+    E --> F[Analytics]
+
+    classDef blue fill:#1F2937,stroke:#58A6FF,color:#58A6FF;
+    class A,B,C,D,E,F blue;
+```
+
 **Stack:** Azure, AWS, Databricks, Snowflake,
 Teradata, SQL Server, Informatica.
 
@@ -378,6 +389,20 @@ Teradata, SQL Server, Informatica.
 Built a centralized enterprise warehouse supporting
 sales, inventory, merchandising, and financial reporting.
 
+```mermaid
+flowchart TD
+    A[Sales Data] --> E[ETL Pipelines]
+    B[Inventory Data] --> E
+    C[Merchandising Data] --> E
+    D[Financial Data] --> E
+    E --> F[Enterprise Data Warehouse]
+    F --> G[Dimensional Models]
+    G --> H[Power BI and SSAS]
+
+    classDef blue fill:#1F2937,stroke:#58A6FF,color:#58A6FF;
+    class A,B,C,D,E,F,G,H blue;
+```
+
 **Stack:** SQL Server, Python, SSIS,
 Informatica, Power BI, SSAS.
 
@@ -393,35 +418,24 @@ Informatica, Power BI, SSAS.
 
 ### Medallion Architecture
 
-```text
-+-------------------------------------------+
-|              SOURCE SYSTEMS               |
-|      APIs | Databases | Files | Events    |
-+---------------------+---------------------+
-                      |
-                      v
-+-------------------------------------------+
-|               BRONZE LAYER                |
-|       Raw Data | Historical Storage       |
-+---------------------+---------------------+
-                      |
-                      v
-+-------------------------------------------+
-|               SILVER LAYER                |
-|    Cleansing | Validation | Data Quality  |
-+---------------------+---------------------+
-                      |
-                      v
-+-------------------------------------------+
-|                GOLD LAYER                 |
-|    Data Marts | Facts | Dimensions        |
-+---------------------+---------------------+
-                      |
-                      v
-+-------------------------------------------+
-|          ANALYTICS & CONSUMPTION          |
-|       Reporting | Power BI | AI/ML        |
-+-------------------------------------------+
+```mermaid
+flowchart TD
+    A[APIs] --> E[Ingestion Layer]
+    B[Databases] --> E
+    C[Flat Files] --> E
+    D[Streaming Events] --> E
+
+    E --> F[Bronze - Raw Data]
+    F --> G[Silver - Validated Data]
+    G --> H[Gold - Business Ready Data]
+
+    H --> I[Data Marts]
+    H --> J[Power BI]
+    H --> K[Machine Learning]
+    H --> L[Enterprise Reporting]
+
+    classDef blue fill:#1F2937,stroke:#58A6FF,color:#58A6FF;
+    class A,B,C,D,E,F,G,H,I,J,K,L blue;
 ```
 
 ---
@@ -445,6 +459,14 @@ Informatica, Power BI, SSAS.
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Syed-Awais-Bokhari&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=58A6FF&icon_color=58A6FF" alt="GitHub Statistics"/>
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Awais-Bokhari&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=58A6FF" alt="Top Languages"/>
+</p>
+
+---
+
+## GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Syed-Awais-Bokhari&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=58A6FF" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -489,5 +511,5 @@ Informatica, Power BI, SSAS.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=58A6FF&height=100&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142C4B,100:245A91&height=120&section=footer" width="100%" alt="Footer"/>
 </p>
